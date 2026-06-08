@@ -76,13 +76,13 @@ npm -v
 ## Step 3 — Install Anypoint CLI
 
 ```bash
-npm install -g Anypoint-cli-v4-public
+npm install -g anypoint-cli-v4-public
 ```
 
 Verify the installation:
 
 ```bash
-Anypoint-cli-v4 --version
+anypoint-cli-v4 --version
 ```
 
 ---
